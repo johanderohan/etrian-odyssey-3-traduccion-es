@@ -2,6 +2,8 @@
 
 [![Invítame a un café en Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/johanderohan)
 
+Ficha del proyecto, capturas y más traducciones al castellano en **[Parches en Castellano](https://parchesencastellano.com/traducciones/nintendo-ds/etrian-odyssey-iii-the-drowned-city)**.
+
 Traducción al **español de España** de *Etrian Odyssey III: The Drowned City* (Nintendo DS, 2010),
 el dungeon crawler de Atlus en el que un gremio de exploradores de la ciudad oceánica de Armoroad
 baja al Laberinto submarino y navega por el mar en busca de la legendaria ciudad sumergida. Nunca
